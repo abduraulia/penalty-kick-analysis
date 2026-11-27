@@ -1,0 +1,4 @@
+venv/
+__pycache__/
+.DS_Store
+data/raw/statsbomb_penalties_raw.json
